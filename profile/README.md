@@ -20,6 +20,8 @@ Production themes for magazines, portfolios, dashboards and docs — one-time pa
 
 [**Browse all themes → liteink.co**](https://liteink.co)
 
+*Part of [UZEN Labs](https://uzenlabs.com) — an independent product lab.*
+
 ---
 
 [![liteink.co](https://img.shields.io/badge/liteink.co-FF7A30?logo=firefoxbrowser&logoColor=white)](https://liteink.co)
