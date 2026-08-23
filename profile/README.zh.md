@@ -20,6 +20,8 @@
 
 [**浏览全部主题 → liteink.co**](https://liteink.co)
 
+*隶属 [UZEN Labs](https://uzenlabs.com)——独立产品实验室。*
+
 ---
 
 [![liteink.co](https://img.shields.io/badge/liteink.co-FF7A30?logo=firefoxbrowser&logoColor=white)](https://liteink.co)
